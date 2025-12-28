@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="450" viewBox="0 0 1440 450" preserveAspectRatio="none">
+    <defs>
+        <!-- Deep blood-red gradient (left->right) -->
+        <linearGradient id="mvGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#5a0000"/>
+            <stop offset="35%" stop-color="#7a0000"/>
+            <stop offset="65%" stop-color="#8f0a0a"/>
+            <stop offset="100%" stop-color="#5a0000"/>
+        </linearGradient>
+
+        <!-- Soft vignette so it feels theatrical, not flat -->
+        <radialGradient id="mvVignette" cx="50%" cy="55%" r="75%">
+            <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+            <stop offset="100%" stop-color="#000000" stop-opacity="0.45"/>
+        </radialGradient>
+
+        <!-- Subtle highlight band (wax sheen) -->
+        <linearGradient id="mvSheen" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
+            <stop offset="50%" stop-color="#ffffff" stop-opacity="0.00"/>
+            <stop offset="100%" stop-color="#000000" stop-opacity="0.10"/>
+        </linearGradient>
+    </defs>
+
+    <!-- Background (transparent, so it sits on GitHub nicely) -->
+    <rect width="1440" height="450" fill="transparent"/>
+
+    <!-- The ribbon -->
+    <path d="M0,0 H1440 V260
+          C1260,340 1120,260 980,300
+          C840,340 760,420 630,350
+          C520,290 450,210 320,300
+          C220,360 120,320 0,260
+          Z"
+          fill="url(#mvGrad)"/>
+
+    <!-- Inner shadow-ish layer to add depth -->
+    <path d="M0,0 H1440 V260
+          C1260,340 1120,260 980,300
+          C840,340 760,420 630,350
+          C520,290 450,210 320,300
+          C220,360 120,320 0,260
+          Z"
+          fill="url(#mvVignette)"/>
+
+    <!-- Sheen -->
+    <path d="M0,0 H1440 V260
+          C1260,340 1120,260 980,300
+          C840,340 760,420 630,350
+          C520,290 450,210 320,300
+          C220,360 120,320 0,260
+          Z"
+          fill="url(#mvSheen)" opacity="0.9"/>
+    </svg>
